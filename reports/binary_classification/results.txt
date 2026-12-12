@@ -1,0 +1,67 @@
+BINARY CLASSIFICATION EXPERIMENT
+Project: RetinaAI - DR vs No DR
+
+1. DATASET
+Dataset: APTOS 2019 Blindness Detection
+Total Images: 3,662
+
+Class 0: No DR = 1,805 images
+Class 1: DR = 1,857 images
+
+2. DATASET SPLITTING
+Training: 2,563 images (70%)
+Validation: 549 images (15%)
+Testing: 550 images (15%)
+
+3. IMAGE PREPROCESSING
+Image Size: 64 x 64 pixels
+Color Format: RGB
+Normalization: Pixel values divided by 255
+Input Shape: 64 x 64 x 3
+
+4. NEURAL NETWORK ARCHITECTURE
+Flatten Layer
+Dense Layer 1: 128 neurons, ReLU activation
+Dense Layer 2: 1 neuron, Sigmoid activation
+
+Total Parameters: 1,573,121
+
+5. TRAINING CONFIGURATION
+Optimizer: Adam
+Learning Rate: 0.001 (initial)
+Loss Function: Binary Crossentropy
+Maximum Epochs: 10
+Batch Size: 32
+Early Stopping: Enabled
+
+6. TEST RESULTS
+Accuracy: 90.36%
+Precision: 89.24%
+Recall: 92.11%
+F1-Score: 90.65%
+
+7. CLASSIFICATION REPORT
+No DR:
+Precision: 92%
+Recall: 89%
+F1-Score: 90%
+
+DR:
+Precision: 89%
+Recall: 92%
+F1-Score: 91%
+
+8. CONCLUSION
+A fully connected neural network with two Dense layers
+was developed to classify retinal fundus images into
+two categories: No Diabetic Retinopathy and Diabetic
+Retinopathy.
+
+The model achieved 90.36% accuracy on the held-out
+test dataset of 550 images.
+
+This experiment demonstrates the use of a simple
+Artificial Neural Network for binary image classification.
+
+The model is an academic prototype and is not intended
+for clinical diagnosis.
